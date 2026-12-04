@@ -15,5 +15,4 @@ I'm currently working on data science and machine learning project , python proj
 ---
 [![](https://komarev.com/ghpvc/?username=truptishinde1919-rgb&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-add this in readmefile
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->.
